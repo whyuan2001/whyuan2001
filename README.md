@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi, I'm Wilder 👋
 
-<!--
-**whyuan2001/whyuan2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Product Manager & Builder focused on **AI Agent workflows**, **browser productivity tools**, and **local-first software**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured Projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**live-tab-groups**](https://github.com/whyuan2001/live-tab-groups) | Real-time Chrome & Edge native tab grouping extension (L1–L4 activity strategy, Manifest V3, 100% local, zero dependencies). | JavaScript · MV3 |
+| [**skill-install-advisor**](https://github.com/whyuan2001/skill-install-advisor) | Evaluates AI/Codex skills from articles or posts, verifies real installable sources, and runs static risk screening. | Python · AI Agents |
+| [**scenario-skill-recommender**](https://github.com/whyuan2001/scenario-skill-recommender) | Searches real sources by workflow scenario and shortlists verified, installable AI/Codex skills. | Python · AI Agents |
+
+---
+
+#### Links
+
+- Portfolio: [whyuan2001.github.io](https://whyuan2001.github.io)
